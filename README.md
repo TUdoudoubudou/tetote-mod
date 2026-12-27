@@ -33,3 +33,5 @@ vrm 模型放进 `BepInEx\plugins\TetoteVrmMod\models\`。
 ## 自制歌曲
 
 存放位置：`BepInEx\plugins\CustomSong\songs\`
+
+编辑器项目：https://github.com/TUdoudoubudou/tetote-chart-editor

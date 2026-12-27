@@ -33,3 +33,5 @@ Applies to: Both official and custom songs, without modifying any chart data. Re
 ## Custom songs
 
 Location: `BepInEx\plugins\CustomSong\songs\`
+
+Chart editor: https://github.com/TUdoudoubudou/tetote-chart-editor
