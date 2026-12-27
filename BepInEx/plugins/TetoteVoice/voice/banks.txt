@@ -1,0 +1,20 @@
+角色语音文件夹对照表
+==========================================================================
+
+文件夹              bank   角色ID      声优                     cue数
+--------------------------------------------------------------------------
+Dorothy          V01    CHR_01    Inori Minase           463
+Miyako           V02    CHR_02    Minami Tsuda           466
+Goare            V03    CHR_03    Tomokazu Sugita        466
+Fier             V04    CHR_04    Miyuki Sawashiro       463
+Yuhata           V05    CHR_05    Nobunaga Shimazaki     463
+Rim              V06    CHR_06    Ari Ozawa              463
+Nisem            V07    CHR_07    Rina Hidaka            463
+Pattie           V08    CHR_08    Satomi Sato            464
+Fran             V10    CHR_10    Rina Kawaguchi         476
+Hatsune Miku     VC01   CHR_C_01  Crypton Future Media   97
+Momosuzu Nene    VC02   CHR_C_02  Voice Actor (Themselves) 237
+System           V_SYS  -                                68
+
+说明：System 文件夹对应日志里的 V00_xxx（系统提示音）。
+角色语音只有编号，游戏内没有台词文本。

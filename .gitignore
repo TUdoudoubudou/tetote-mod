@@ -1,0 +1,13 @@
+# never commit user assets / local runtime data
+*.vrm
+*.vrmdat
+*.log
+*.bak
+*.bak_*
+*.old
+.DS_Store
+Thumbs.db
+BepInEx/plugins/CustomSong/songs/*
+!BepInEx/plugins/CustomSong/songs/★放歌曲到这里.txt
+BepInEx/plugins/TetoteVrmMod/models/*
+!BepInEx/plugins/TetoteVrmMod/models/★放模型到这里.txt

@@ -1,0 +1,84 @@
+Tetote 语音 cue 对照表（来自游戏 audiotable）
+============================================================
+
+【重要】游戏里没有台词文本数据，只有 cue 名。
+系统语音的 cue 名带语义（见下表）；角色语音 V01~V10
+只有编号如 V01_0000，没有文字说明。想知道某个编号对应哪句，
+请把 logCues=true 打开实际游玩，看 voiceswap.log 里的触发记录。
+
+--- 系统 / 游戏流程语音 V00（_EN 结尾是英文版）---
+V00_ING_READY                    准备
+V00_ING_FINISH                   结束
+V00_ING_GO                       开始
+V00_ING_POSINGTIME               摆姿势时间
+V00_ING_COUNT2                   倒数 2
+V00_ING_COUNT1                   倒数 1
+V00_ING_POSING                   摆姿势中
+V00_ING_HAI                      好 / 是的
+V00_ING_TUTORIAL01               教程
+V00_ING_TUTORIAL02               教程
+V00_ING_TUTORIAL03               教程
+V00_ING_TUTORIAL04               教程
+V00_SYS_TUTORIALPOP01            教程弹窗
+V00_SYS_TUTORIALPOP02            教程弹窗
+V00_SYS_LOGINDESCRIPTION         登录说明
+V00_SYS_ENTRY                    
+V00_SYS_GPPURCHASE01             付费购买
+V00_SYS_GPPURCHASE02             付费购买
+V00_SYS_NAMEENTRY                输入名字
+V00_SYS_HEIGHTSETTING            身高设置
+V00_SYS_CALIBRATION              校准
+V00_SYS_ATTENTION                注意提示
+V00_SYS_STARTUP01                启动
+V00_SYS_STARTUP02                启动
+V00_SYS_TIMEUP30                 剩余 30 秒
+V00_SYS_TIMEUP10                 剩余 10 秒
+V00_SYS_FLAVOR01                 闲聊
+V00_SYS_FLAVOR02                 闲聊
+V00_SYS_LEVELSELECT              难度选择
+V00_SYS_STANDARD                 标准
+V00_SYS_EXPERT                   专家
+V00_SYS_ULTIMATE                 终极
+V00_SYS_POSEPRACTICE             姿势练习
+V00_SYS_CONECT                   连接
+V00_SYS_MANIAC                   疯狂
+V00_ING_READY_EN                 准备
+V00_ING_FINISH_EN                结束
+V00_ING_GO_EN                    开始
+V00_ING_POSINGTIME_EN            摆姿势时间
+V00_ING_COUNT2_EN                倒数 2
+V00_ING_COUNT1_EN                倒数 1
+V00_ING_POSING_EN                摆姿势中
+V00_ING_HAI_EN                   好 / 是的
+V00_ING_TUTORIAL01_EN            教程
+V00_ING_TUTORIAL02_EN            教程
+V00_ING_TUTORIAL03_EN            教程
+V00_ING_TUTORIAL04_EN            教程
+V00_SYS_TUTORIALPOP01_EN         教程弹窗
+V00_SYS_TUTORIALPOP02_EN         教程弹窗
+V00_SYS_LOGINDESCRIPTION_EN      登录说明
+V00_SYS_ENTRY_EN                 
+V00_SYS_GPPURCHASE01_EN          付费购买
+V00_SYS_GPPURCHASE02_EN          付费购买
+V00_SYS_NAMEENTRY_EN             输入名字
+V00_SYS_HEIGHTSETTING_EN         身高设置
+V00_SYS_CALIBRATION_EN           校准
+V00_SYS_ATTENTION_EN             注意提示
+V00_SYS_STARTUP01_EN             启动
+V00_SYS_STARTUP02_EN             启动
+V00_SYS_TIMEUP30_EN              剩余 30 秒
+V00_SYS_TIMEUP10_EN              剩余 10 秒
+V00_SYS_FLAVOR01_EN              闲聊
+V00_SYS_FLAVOR02_EN              闲聊
+V00_SYS_LEVELSELECT_EN           难度选择
+V00_SYS_STANDARD_EN              标准
+V00_SYS_EXPERT_EN                专家
+V00_SYS_ULTIMATE_EN              终极
+V00_SYS_POSEPRACTICE_EN          姿势练习
+
+--- 角色语音 V01~V10 ---
+V01_0000 ~ V01_0475     CHR_01 / 角色 1
+V02_0000 ~ V02_0470     CHR_02 / 角色 2
+V03_0000 ~ V03_0470     CHR_03 / 角色 3
+... 依此类推，V10 同理
+另有 V01_SP_0376 等特殊编号。

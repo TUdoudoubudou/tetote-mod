@@ -1,0 +1,36 @@
+# Menu  (bank Character1, 32 cues)
+# Put audio files here. Use the full cue name:
+#   v_result_levelup.mp3
+
+v_ingame_begining
+v_ingame_clear
+v_ingame_fault
+v_ingame_finale
+v_ingame_lecture
+v_ingame_lecture_end
+v_ingame_lecture
+v_ingame_lecture_start
+v_ingame_missed
+v_ingame_music_start
+v_ingame_playing
+v_ingame_posecount1
+v_ingame_posecount2
+v_ingame_posecount3
+v_ingame_posing
+v_m_select_decision
+v_m_select_letsgo
+v_m_select_start
+v_menu_appearance
+v_menu_body_touch
+v_menu_countdown
+v_menu_decision
+v_menu_head_stroke
+v_menu_idle
+v_p_select_decision
+v_result_accessories_change
+v_result_continue
+v_result_gameover
+v_result_levelup
+v_result_score
+v_result_start
+v_result_title_change
