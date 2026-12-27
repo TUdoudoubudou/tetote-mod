@@ -1,5 +1,7 @@
 # Tetote 模组
 
+[English](README_EN.md)
+
 ## 功能
 
 - 自制谱播放

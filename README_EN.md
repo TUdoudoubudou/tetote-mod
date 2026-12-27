@@ -1,5 +1,7 @@
 # Tetote Mod
 
+[中文](README.md)
+
 ## Features
 
 - Custom song playback
